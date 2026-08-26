@@ -17,12 +17,11 @@ A Gradle project has the following structure, starting from the root folder:
 
 Gradle commands defined by this project:
 
-- `./gradlew compileJava` compiles the source code into the `lib/build` folder
-- `./gradlew compileTestJava` runs `./gradlew compileJava` and compiles the test code into the `lib/build` folder, but doesn't run unit tests
-- `./gradlew test` runs `./gradlew compileTestJava` and runs all unit tests, and produces a [JaCoCo](https://www.jacoco.org/jacoco/index.html) code coverage report in `lib/build`
-- `./gradlew build` runs `./gradlew test` and if all tests pass, creates a `.jar` file of the project in the `lib/build` folder
+- `./gradlew compileJava` compiles the source code into the `build` folder
+- `./gradlew compileTestJava` runs `./gradlew compileJava` and compiles the test code into the `build` folder, but doesn't run unit tests
+- `./gradlew test` runs `./gradlew compileTestJava` and runs all unit tests, and produces a [JaCoCo](https://www.jacoco.org/jacoco/index.html) code coverage report in `build`
+- `./gradlew build` runs `./gradlew test` and if all tests pass, creates a `.jar` file of the project in the `build` folder
 - `./gradlew publishToMavenLocal` runs `./gradlew build` and installs the created `.jar` file in `~/.m2/repository/`, which is where all Gradle dependencies get installed
 - `./gradlew javadoc` generates Javadoc documentation of the source code
-- `./gradlew clean` deletes the `lib/build` folder
-- `./gradlew dependencyUpdates` updates all dependency version numbers in `build.gradle[.kts]`
-- `./gradlew :lib:dependencies --configuration runtimeClasspath` outputs the dependency tree of the project, excluding test (dev) dependencies
+- `./gradlew clean` deletes the `build` folder
+- `./gradlew dependencies --configuration runtimeClasspath` outputs the dependency tree of the project, excluding test (dev) dependencies
