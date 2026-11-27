@@ -48,3 +48,7 @@ tasks.jacocoTestReport {
         html.required = true
     }
 }
+
+tasks.register<Exec>("ll") {
+    commandLine("ls", "-la")
+}
